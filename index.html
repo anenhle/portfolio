@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Anenhle Mbuthuma</title>
+</head>
+
+<body>
+
+    <!-- HOME SECTION -->
+
+    <section id="home">
+
+        <!-- NAVBAR -->
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <p><i>AM</i></p>
+            </div>
+
+            <!-- MENU TOGGLE -->
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon">
+                &#9776;
+            </label>
+
+            <!-- NAV LINKS -->
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#jobInterest">Job Interests</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- FRONT SECTION -->
+
+        <div class="front">
+
+            <!-- LEFT SIDE -->
+
+            <div class="left-side">
+
+                <p id="slogan">
+                    <i>Meet your future Cloud Engineer....</i>
+                </p>
+
+                <h3>
+                    <span class="letter">A</span>NENHLE
+                    <span class="letter">M</span>BUTHUMA
+                </h3>
+
+                <div class="intro">
+
+                    <p>
+                        Explore my tech journey as an aspiring Cloud Engineer,
+                        where every step reflects a growing passion for cloud technologies.
+                        This portfolio offers a glimpse into my continuous learning,
+                        hands-on skills and commitment to building a future in the
+                        ever-evolving world of cloud computing.
+                    </p>
+
+                </div>
+
+                <a href="resume.pdf" download class="cv-btn">
+                    Download My CV
+                </a>
+
+            </div>
+
+            <!-- RIGHT SIDE IMAGE -->
+
+            <div class="home-image">
+
+                <img src="images/anenhle.jpg" alt="My Image">
+
+            </div>
+
+        </div>
+
+    </section>
+    <section id="about">
+        <p class="title"><i>Skills I Have Acquired...</i></p>
+
+        <div class="card-container">
+            <div class="flip-card" onclick="this.classList.toggle('clicked')">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <span class="flip-icon">⟳</span>
+                        <img src="images/awsRestart.jpg" alt="aws restart badge">
+                        <h4>Cloud Computing</h4>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>AWS</h4>
+                        <p>
+                            Recieved job-specific training for roles such as technical support, systems administration, cloud automation and infrastructure operations, and cloud architecture. Gained hands-on experience with AWS services, including EC2, S3, RDS, Lambda, and CloudFormation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="flip-card" onclick="this.classList.toggle('clicked')">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <span class="flip-icon">⟳</span>
+                        <img src="images/webDevCert.png" alt="talent4startup badge">
+                        <h4>Web Development</h4>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>Web Development</h4>
+                        <p>
+                            Proficient in web development technologies, including HTML, CSS, JavaScript, and modern frameworks. Experienced in creating responsive and user-friendly web applications.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('clicked')">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <span class="flip-icon">⟳</span>
+                        <img src="images/awsAI.jpg" alt="aws ai badge">
+                        <h4>Artificial Intelligence</h4>
+                    </div>
+                    <div class="flip-card-back">
+                        <h4>Artificial Intelligence</h4>
+                        <p>
+                            Gained foundational knowledge in artificial intelligence, including machine learning algorithms, natural language processing, and computer vision. Familiar with AI frameworks and tools for developing intelligent applications.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section id="projects" class="projects-sections">
+        <p class="title" id="projectTitle"><i>Projects I've Worked On...</i></p>
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="https://img.magnific.com/premium-vector/file-manager-dashboard-ui-kit_279329-598.jpg?w=740" alt="cloudBox">
+                <div class="project-content">
+                    <h5 >Cloud Box</h5>
+                    <p>Cloud file storage.</p>
+
+                    <div class="tech-stack">
+                        <span>ASP.NET</span>
+                        <span>C#</span>
+                        <span>SQL</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/anenhle/restuarant-website" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/459454200134081.665db18a170f2.png" alt="healthcareApp">
+                <div class="project-content">
+                    <h5 >HealthCare App</h5>
+                    <p>Digitalizes day-to-day activites to increase efficiency.</p>
+
+                    <div class="tech-stack">
+                        <span>SignalR</span>
+                        <span>ASP.NET</span>
+                        <span>SQL</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/anenhle/smarthouse" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://flumewater.com/wp-content/uploads/2020/09/ios_dashboard.png" alt="waterManagementSystem">
+                <div class="project-content">
+                    <h5>Water Management System</h5>
+                    <p>Oversees the water distribution over a region.</p>
+
+                    <div class="tech-stack">
+                        <span>ASP.NET</span>
+                        <span>C#</span>
+                        <span>SQL</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="https://github.com/anenhle/Water-Management-App" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="jobInterest">
+        <p class="title"><i>Job Interests...</i></p>
+        <div class="category-container">
+            <div class="category">
+                <p class="sub-title"><i>Software Development</i></p>
+                <ul>
+                    <li>Junior Software Engineer</li>
+                    <li>API Integration Developer</li>
+                    <li>QA/Software Tester</li>
+                    <li>Technical Support Developer</li>
+                </ul>
+            </div>
+
+            <div class="category">
+                <p class="sub-title"><i>Cloud Computing</i></p>
+                <ul>
+                    <li>Cloud Support Associate</li>
+                    <li>Junior Cloud Engineer</li>
+                    <li>Systems Administrator Intern</li>
+                    <li>Cloud Security Support Analyst</li>
+                    <li>Infrastructure Support Technician</li>
+                    <li>Junior Solutions Architect Support</li>
+                </ul>
+            </div>
+
+            <div class="category">
+                <p class="sub-title"><i>Data Analytics</i></p>
+                <ul>
+                    <li>Data Analyst</li>
+                    <li>Business Intelligence Developer</li>
+                    <li>SQL Developer</li>
+                    <li>Machine Learning Engineer</li>
+                </ul>
+            </div>
+
+            <div class="category">
+                <p class="sub-title"><i>AI/ Automation</i></p>
+                <ul>
+                    <li>Prompt Engineering Assistant</li>
+                    <li>Automation Specialist</li>
+                    <li>Robotic Process Automation (RPA) Developer</li>
+                </ul>
+            </div>
+       </div>
+    </section>
+    <section id="contact">
+        <p class="title"><i>Let's Connect...</i></p>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Contact Info:</h3>
+                <div class="info-box">
+                    <h4>Address</h4>
+                    <p>Nelson Mandela University, Gqeberha, Port Elizabeth, Eastern Cape 6001</p>  
+                </div>
+                <div class="info-box">
+                    <h4>Email</h4>
+                    <p><a href="mailto:s223245690@mandela.ac.za">s223245690@mandela.ac.za</a></p>
+                </div>
+                <div class="info-box">
+                    <h4>Phone</h4>
+                    <p><a href="tel:+27736980430">+27 73 698 0430</a></p>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/anenhle-mbuthuma-98046224a" target="_blank"><img src="https://static.vecteezy.com/system/resources/previews/021/460/490/original/linkedin-logo-free-download-free-png.png" alt="linkedIn" id="linkedIn"></a>
+                    <a href="https://github.com/anenhle" target="_blank"><img src="https://s3-alpha.figma.com/hub/file/2148597956383933267/resized/1200x720/da1351f5-b564-477f-a8f1-5b33fca5166a-cover.png" alt="GitHub" id="GitHub"></a>
+                    <a href="https://www.instagram.com/anenhle_m" target="_blank"><img src="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc3/Instagram_Logo_png.png" alt="Instagram" id="Instagram"></a>
+                </div>
+            </div>
+            <!-- CONTACT FORM  right side-->
+             <div class="contact-form">
+                <form action="https://formspree.io/f/xgodpvaj" method="post" id="form">
+                    <div class="input-group">
+                        <input type="text" name="name" placeholder="Name:" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" name="email" placeholder="Email:" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea name="message" placeholder="Your Message:" required></textarea>
+                    </div>
+                    <button type="submit">Send Message</button>
+                </form>
+             </div>
+        </div>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps?q=Nelson%20Mandela%20University%20Gqeberha&output=embed" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+<script>
+    //i want other cards to close when one is clicked
+    const cards = document.querySelectorAll('.flip-card');
+    const sendMessageBtn = document.querySelector('.contact-form button');
+    const form = document.getElementById('form');
+
+    cards.forEach(card => {
+        card.addEventListener('click', function(){
+            cards.forEach(c => {
+                if (c !== card) {
+                    c.classList.remove('clicked');
+                }
+            });
+            this.classList.toggle('clicked');
+        });
+    });
+
+    form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        const formData = new FormData(form);
+
+        const response = await fetch(form.action, {
+            method: form.method,
+            body: formData,
+            headers: {
+                'Accept': 'application/json'
+            }
+        });
+
+        if (response.ok) {
+            alert("Message sent successfully!");
+            form.reset();
+        } else {
+            alert("Oops! Something went wrong.");
+        }
+    });
+
+</script>
+</body>
+</html>
